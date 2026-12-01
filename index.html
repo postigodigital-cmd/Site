@@ -156,6 +156,14 @@ header.solid{background:rgb(var(--ov) / .92);backdrop-filter:blur(12px);-webkit-
 .extra b{font-family:var(--serif);font-size:20px}
 .extra p{color:var(--suave);font-size:14.5px}
 .extra .v{font-family:var(--serif);font-weight:700;font-size:20px;color:var(--luz);white-space:nowrap}
+.extra.gi{display:block}.gi-t p{max-width:640px}
+.niveis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.nv{border:1px solid var(--linha);border-radius:10px;padding:20px 22px;position:relative}
+.nv.dest{border-color:var(--luz)}.nv em{position:absolute;top:-11px;left:18px;background:var(--luz);color:#1E3227;font-style:normal;font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:99px}
+.nv b{display:block;font-size:19px}.nv .v{display:block;margin:4px 0 12px}
+.nv ul{list-style:none;padding:0;margin:0 0 10px}.nv li{font-size:14.5px;color:var(--txt);padding:4px 0 4px 16px;position:relative}.nv li:before{content:"";position:absolute;left:0;top:12px;width:8px;height:2px;background:var(--luz)}
+.nv p{font-size:13.5px}
+@media(max-width:920px){.niveis{grid-template-columns:1fr}}
 .nota{margin-top:22px;font-size:14px;color:var(--fraco)}
 @media(max-width:920px){.precos,.extras{grid-template-columns:1fr}}
 
@@ -374,9 +382,13 @@ footer a{color:var(--suave)}
     </div>
     <div class="extras">
       <div class="extra rv" style="grid-column:1/-1"><div><b>Perfil Google</b><p>Criação ou melhoria do seu perfil no Google e no Google Maps: fotografias, horário, serviços e ligação ao site e às redes sociais. Um bom primeiro passo para ser encontrado.</p></div><span class="v">49 €</span></div>
+      <div class="extra gi rv" style="grid-column:1/-1"><div class="gi-t"><b>Gestão de Instagram</b><p>Publicações feitas por nós a partir das suas fotografias e vídeos, todos os meses. Pode mudar de plano ou cancelar quando quiser.</p></div>
+        <div class="niveis">
+          <div class="nv"><b>Leve</b><span class="v">90 €/mês</span><ul><li>8 publicações (2 reels)</li><li>4 stories</li><li>Instagram</li></ul><p>Ideal para cafés, lojas e pequenos negócios.</p></div>
+          <div class="nv dest"><em>Recomendado</em><b>Completa</b><span class="v">150 €/mês</span><ul><li>12 publicações (4 reels)</li><li>8 stories</li><li>Instagram e Facebook</li><li>Relatório mensal</li></ul></div>
+          <div class="nv"><b>Plus</b><span class="v">240 €/mês</span><ul><li>20 publicações (6 reels)</li><li>12 stories</li><li>Instagram e Facebook</li><li>Respostas a comentários</li><li>Relatório mensal</li></ul><p>Para restaurantes e alojamentos com muito para mostrar.</p></div>
+        </div></div>
       <div class="extra rv"><div><b>Instagram Arranque</b><p>Perfil refeito (foto, bio, destaques) e 9 publicações para a grelha.</p></div><span class="v">150 €</span></div>
-      <div class="extra rv d1"><div><b>Instagram Mensal Leve</b><p>8 publicações por mês. Ideal para cafés, lojas e pequenos negócios.</p></div><span class="v">90 €/mês</span></div>
-      <div class="extra rv"><div><b>Gestão mensal de Instagram</b><p>12 publicações por mês no Instagram e Facebook, com relatório.</p></div><span class="v">150 €/mês</span></div>
       <div class="extra rv d1"><div><b>Manutenção do site</b><p>Alterações de preços, fotografias e textos, até 1 hora por mês.</p></div><span class="v">15 €/mês</span></div>
     </div>
     <p class="nota">Domínio e alojamento em nome do cliente. Duas rondas de alterações incluídas.</p>
