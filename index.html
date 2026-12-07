@@ -368,6 +368,18 @@ section.claro .para span{border-color:rgba(30,50,39,.22);color:#1E3227;backgroun
  .etq-tb .sep{display:none}.etq-tb .l2{display:block}
 }
 @media(max-width:920px){.pq2{gap:32px}}
+/* carrossel telemóvel */
+.tela.car .sl{position:absolute;inset:0;opacity:0;-webkit-transition:opacity .8s ease;transition:opacity .8s ease}
+.tela.car .sl.on{opacity:1}
+.h2palco .tb .tela.car .sl.sai .rola{background-position:50% 14%}
+.tela.car .sl .topo{width:100%}
+.h2palco .tb .tela.car .rola{-webkit-animation:none;animation:none;background-position:50% 0}
+.h2palco .tb .tela.car .sl.on .rola{-webkit-animation:rolat 4.6s ease-in-out .5s both;animation:rolat 4.6s ease-in-out .5s both}
+@-webkit-keyframes rolat{from{background-position:50% 0%}to{background-position:50% 14%}}
+@keyframes rolat{from{background-position:50% 0%}to{background-position:50% 14%}}
+.etq-tb{-webkit-transition:opacity .35s;transition:opacity .35s}
+@media (prefers-reduced-motion:reduce){.h2palco .tb .tela.car .sl.on .rola{-webkit-animation:none;animation:none}}
+
 @media(min-width:561px) and (max-width:860px){
  .h2palco{max-width:560px;height:500px;margin-bottom:30px}
  .h2palco .tab{width:80%}
@@ -591,8 +603,8 @@ section.claro{--luz:#A9792A}
     <div class="h2palco" aria-hidden="true">
       <a class="btn btn-c btn-principal btnB" href="#contacto">Pedir esboço grátis <svg class="seta"><use href="#seta"/></svg></a>
       <div class="h2msg"><span>Pensado para o telemóvel</span><p>A maioria dos seus clientes vai vê-lo primeiro no telemóvel. Por isso, cada site é desenhado a começar por aí.</p></div>
-      <div class="tab"><span class="etq etq-tab">caso real · Hortelã da Ribeira</span><div class="cam"></div><div class="tela"><div class="rola" style="background-image:url(/img/e22e57f948.jpg)"></div></div></div>
-      <div class="tel tb"><div class="ilha"></div><div class="tela"><img class="topo" src="/img/c41518a416.png" alt=""><div class="rola" style="background-image:url(/img/1e51894a94.jpg)"></div></div><span class="etq etq-tb">negócio local<i class="sep"> · </i><i class="l2">exemplo</i></span></div>
+      <div class="tab"><span class="etq etq-tab">caso real · Hortelã da Ribeira</span><div class="cam"></div><div class="tela"><div class="rola" style="background-image:url(/img/hortela-tablet.jpg)"></div></div></div>
+      <div class="tel tb"><div class="ilha"></div><div class="tela car"><div class="sl on"><img class="topo" src="/img/sb-hortela.png" alt=""><div class="rola" style="background-image:url(/img/r-hortela.jpg)"></div></div><div class="sl"><img class="topo" src="/img/c41518a416.png" alt=""><div class="rola" style="background-image:url(/img/1e51894a94.jpg)"></div></div><div class="sl"><img class="topo" src="/img/sb-empresa.png" alt=""><div class="rola" style="background-image:url(/img/r-empresa.jpg)"></div></div><div class="sl"><img class="topo" src="/img/sb-junta.png" alt=""><div class="rola" style="background-image:url(/img/r-junta.jpg)"></div></div></div><span class="etq etq-tb" aria-live="off">alojamento<i class="sep"> · </i><i class="l2">caso real</i></span></div>
     </div>
   </div>
 </section>
@@ -843,5 +855,6 @@ section.claro{--luz:#A9792A}
 </script>
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a6a53b91c1564ab09297e2832be69264"}'></script><script>(function(){var g=document.querySelectorAll('.sel');for(var i=0;i<g.length;i++)(function(sel){var c=document.querySelector(sel.getAttribute('data-alvo')),b=sel.querySelectorAll('button'),k=c.children;function ver(n){for(var j=0;j<b.length;j++){b[j].className=j==n?'on':'';if(k[j])k[j].className=k[j].className.replace(/ ?ativo/g,'')+(j==n?' ativo':'')}}for(var j=0;j<b.length;j++)(function(j){b[j].onclick=function(){ver(j)}})(j);ver(+(sel.getAttribute('data-ini')||1))})(g[i])})();</script>
 <script>(function(){function f(){var p=document.querySelector('.h2palco');if(!p)return;var t=p.querySelector('.tab'),m=p.querySelector('.tb');p.style.setProperty('--tabb',(t.offsetTop+t.offsetHeight)+'px');p.style.setProperty('--telw',m.offsetWidth+'px');p.style.setProperty('--telb',(m.offsetTop+m.offsetHeight)+'px')}f();addEventListener('load',f);addEventListener('resize',f)})();</script>
+<script>(function(){var c=document.querySelector('.h2palco .tela.car');if(!c||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var k=c.querySelectorAll('.sl'),e=c.parentNode.querySelector('.etq-tb'),L=[['alojamento','caso real'],['negócio local','exemplo'],['empresa','exemplo'],['instituição','exemplo']],i=0;setInterval(function(){if(document.hidden)return;var o=k[i];o.className='sl sai';setTimeout(function(){o.className=o.className.replace(' sai','')},900);i=(i+1)%k.length;k[i].className='sl on';e.style.opacity=0;setTimeout(function(){e.innerHTML=L[i][0]+'<i class="sep"> · </i><i class="l2">'+L[i][1]+'</i>';e.style.opacity=1},350)},4200)})();</script>
 </body>
 </html>
