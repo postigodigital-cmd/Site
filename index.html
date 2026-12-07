@@ -521,6 +521,17 @@ section.claro{--luz:#A9792A}
 .kt .sbar{position:absolute;top:0;left:0;right:0;height:44px;display:flex;justify-content:space-between;align-items:center;padding:0 22px 0 30px;color:#F3EBDD;font:600 13px var(--sans);z-index:2;pointer-events:none}
 .kt .sb-i{display:flex;gap:5px;align-items:center}.kt .sb-i svg{height:11px;width:auto;fill:#F3EBDD;color:#F3EBDD}
 @media(min-width:700px) and (max-width:1100px){.kt .sbar{height:38px;font-size:11.5px;padding:0 18px 0 24px}.kt .sb-i svg{height:9.5px}}
+@media(max-width:860px){.hero2 .h2grid{display:flex;flex-direction:column;gap:0}.hero2 .h2txt{display:contents}.hero2 .lsw{order:0;align-self:flex-start;margin-bottom:16px}.hero.hero2{padding-top:96px!important;min-height:0!important}.hero2 .h2palco{margin-top:0;width:100%;align-self:stretch}.hero2 .h2palco{order:1;height:calc(var(--telb,330px) + 22px)!important;margin-bottom:20px}.hero2 .h2msg{display:none}.hero2 .kicker{order:2}.hero2 h1{order:3}.hero2 .sub{order:4}.hero2 .acoes{order:5}.hero2 .provas{order:7}.hero2 .msgB{order:6;display:block}}
+.msgB{display:none;border-left:2px solid #E9B25A;padding:2px 0 2px 14px;margin:30px 0 26px}.msgB span{display:block;font:600 11px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#E9B25A;margin-bottom:6px}.msgB p{font-size:14px;color:rgba(243,235,221,.85);margin:0}
+.btnB{display:none}
+@media(max-width:860px){.hero2 .btnB{display:inline-flex;position:absolute;left:0;top:calc((var(--tabb,250px) + var(--telb,330px)) / 2 - 24px);z-index:3;padding:14px 20px;font-size:14.5px;max-width:calc(100% - var(--telw,112px) - 22px);justify-content:center}.hero2 .acoes{display:none}}
+@media(max-width:380px){.hero2 .btnB{padding:13px 14px;font-size:13px;gap:7px}}.hero2 .btnB{white-space:nowrap}
+@media(max-width:860px){.hero2 .h2palco .tb{transform:translateY(-32px)}.hero2 .btnB{margin-top:13px}}
+@media(min-width:561px) and (max-width:860px){.hero2 .btnB{top:calc(var(--telb,500px) - 32px - 53px);margin-top:0}}
+@media(max-width:860px){.hero2 .kicker,.hero2 h1,.hero2 .sub,.hero2 .provas,.hero2 .msgB{align-self:stretch;text-align:left;margin-left:0;margin-right:0}}
+@media(min-width:561px) and (max-width:860px){.hero2 .h2palco{max-width:none!important}.hero2 .h2palco .tab{width:80%!important;max-width:none!important}.hero2 .h2palco .tb{width:190px!important;--h:370px!important;right:0!important;left:auto!important}.hero2 .msgB{max-width:560px}}
+@media(max-width:600px){.para{gap:7px!important}.para span{padding:7px 13px!important;font-size:13.5px!important}}
+@media(max-width:380px){.para span{padding:6px 11px!important;font-size:13px!important}.para{gap:6px!important}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Postigo Digital","url":"https://postigodigital.pt/","description":"Sites e Instagram para alojamentos turísticos e negócios locais.","telephone":"+351923225607","email":"francisco@postigodigital.pt","areaServed":"PT","priceRange":"€€"}</script>
 </head>
@@ -564,19 +575,21 @@ section.claro{--luz:#A9792A}
   <div class="wrap h2grid">
     <div class="h2txt">
     <div class="lsw" role="group" aria-label="Language / Língua"><span aria-current="true">PT</span><a href="/en/" hreflang="en" lang="en">EN</a></div>
-    <p class="kicker">Sites e Instagram para alojamentos e negócios locais</p>
-    <h1><span>Sites e Instagram</span><span>que trazem clientes diretos.</span></h1>
+    <p class="kicker">Sites e Instagram feitos à medida</p>
+    <h1><span>Sites e Instagram</span><span>que trazem mais clientes.</span></h1>
     <p class="sub">Prontos em 10 dias, a preço fechado e sem mensalidades. Feitos à medida para <span class="roda"><b>alojamentos</b><b>cafés</b><b>restaurantes</b><b>lojas</b><b>clínicas</b><b>empresas</b><b>associações</b></span></p>
     <div class="acoes">
       <a class="btn btn-c btn-principal" href="#contacto">Pedir esboço grátis <svg class="seta"><use href="#seta"/></svg></a>
     </div>
-    <div class="provas">
+    <div class="msgB"><span>Pensado para o telemóvel</span><p>A maioria dos seus clientes vai vê-lo primeiro no telemóvel. Por isso, cada site é desenhado a começar por aí.</p></div>
+      <div class="provas">
       <div><b>10 dias</b><span>até estar no ar</span></div>
       <div><b>100/100</b><span>velocidade no teste Google</span></div>
       <div><b>350 €</b><span>site a partir de</span></div>
     </div>
     </div>
     <div class="h2palco" aria-hidden="true">
+      <a class="btn btn-c btn-principal btnB" href="#contacto">Pedir esboço grátis <svg class="seta"><use href="#seta"/></svg></a>
       <div class="h2msg"><span>Pensado para o telemóvel</span><p>A maioria dos seus clientes vai vê-lo primeiro no telemóvel. Por isso, cada site é desenhado a começar por aí.</p></div>
       <div class="tab"><span class="etq etq-tab">caso real · Hortelã da Ribeira</span><div class="cam"></div><div class="tela"><div class="rola" style="background-image:url(/img/e22e57f948.jpg)"></div></div></div>
       <div class="tel tb"><div class="ilha"></div><div class="tela"><img class="topo" src="/img/c41518a416.png" alt=""><div class="rola" style="background-image:url(/img/1e51894a94.jpg)"></div></div><span class="etq etq-tb">negócio local<i class="sep"> · </i><i class="l2">exemplo</i></span></div>
