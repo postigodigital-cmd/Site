@@ -643,7 +643,69 @@ section.claro .btn-c:hover{background:#1E3227!important;color:#F3EBDD!important}
 .pq-so b{color:#1E3227}
 .pq-so a{color:#1E3227;font-weight:600;text-decoration:underline;text-decoration-color:#E9B25A;text-underline-offset:4px;white-space:nowrap}
 @media(max-width:860px){.pq-so{text-align:left;font-size:15.5px;margin-top:18px}}
-.so-p li .so-ex{display:flex;align-items:center;gap:8px;width:fit-content;margin-top:12px;min-height:40px;padding:8px 16px;border-radius:99px;background:#1E3227;color:#F3EEE3;font-weight:600;font-size:14.5px;text-decoration:none}.so-p li .so-ex span{color:#E9B25A;font-size:16px;line-height:1}</style>
+.so-p li .so-ex{display:flex;align-items:center;gap:8px;width:fit-content;margin-top:12px;min-height:40px;padding:8px 16px;border-radius:99px;background:#1E3227;color:#F3EEE3;font-weight:600;font-size:14.5px;text-decoration:none}.so-p li .so-ex span{color:#E9B25A;font-size:16px;line-height:1}
+/* precos v5 (opção A, 13/12) */
+#precos .pa-gar{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;list-style:none}
+#precos .pa-gar li{display:flex;align-items:center;gap:8px;font-size:14.5px;color:var(--txt);border:1px solid var(--linha2);border-radius:99px;padding:7px 14px 7px 10px;line-height:1.35}
+#precos .pa-gar svg{width:18px;height:18px;flex:none}
+#precos .pa-planos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px;align-items:stretch}
+#precos .pa-p{position:relative;background:#233A2D;border:1px solid var(--linha2);border-radius:16px;padding:30px 28px 28px;display:flex;flex-direction:column}
+#precos .pa-p.dest{border:1.5px solid var(--luz);background:#284334}
+#precos .pa-selo{position:absolute;top:-13px;left:26px;background:var(--luz);color:#1E3227;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 12px;border-radius:99px}
+#precos .pa-p h3{font-size:24px}
+#precos .pa-para{color:var(--suave);font-size:15px;margin-top:6px;min-height:48px}
+#precos .pa-pr{display:flex;align-items:baseline;gap:12px;margin:18px 0 22px;flex-wrap:wrap}
+#precos .pa-pr b{font-family:var(--serif);font-size:50px;line-height:1;color:var(--luz)}
+#precos .pa-pr s{font-size:14.5px;color:var(--fraco)}
+#precos .pa-p .btn{justify-content:center;margin-top:auto;padding:15px 22px;font-size:16px}
+#precos .pa-p.dest .btn{background:var(--luz);border-color:var(--luz);color:#1E3227}
+#precos .pa-comp{margin-top:28px;border:1px solid var(--linha2);border-radius:16px;overflow:hidden}
+#precos .pa-comp summary{list-style:none;cursor:pointer;display:none}
+#precos .pa-comp summary::-webkit-details-marker{display:none}
+#precos .pa-comp table{width:100%;border-collapse:collapse;font-size:15px}
+#precos .pa-comp th,#precos .pa-comp td{padding:12px 16px;border-top:1px solid var(--linha);text-align:center}
+#precos .pa-comp thead th{border-top:0;font-family:var(--serif);font-size:17px;padding:16px;background:rgba(0,0,0,.12)}
+#precos .pa-comp thead th:first-child{text-align:left;font-family:var(--sans);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--suave);font-weight:600}
+#precos .pa-comp td:first-child{text-align:left;color:var(--suave)}
+#precos .pa-comp .d{background:rgba(233,178,90,.07)}
+#precos .pa-comp .val{color:var(--txt);font-weight:600}
+#precos .pa-comp .no{color:var(--fraco)}
+#precos .pa-cu{display:none}
+#precos .pa-duas{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;margin-top:56px}
+#precos .pa-bloco{border:1px solid var(--linha2);border-radius:16px;padding:28px}
+#precos .pa-bloco h3{font-size:23px}
+#precos .pa-bloco>p{color:var(--suave);font-size:15px;margin:6px 0 14px}
+#precos .pa-l{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-top:1px solid var(--linha)}
+#precos .pa-l .n{font-family:var(--serif);font-weight:700;font-size:18.5px}
+#precos .pa-l .n em{font-style:normal;font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--luz);color:#1E3227;border-radius:99px;padding:2px 9px;margin-left:8px;vertical-align:3px}
+#precos .pa-l .n span{display:block;font-family:var(--sans);font-weight:400;font-size:14.5px;color:var(--suave);margin-top:2px}
+#precos .pa-l .v{font-size:21px}
+#precos .pa-nota{margin-top:28px;font-size:14px;color:var(--fraco);max-width:900px}
+@media(max-width:920px){
+ #precos .lead{font-size:17px}
+ #precos .pa-gar li{font-size:14px}
+ #precos .pa-planos{grid-template-columns:1fr;gap:16px;margin-top:36px}
+ #precos .pa-p{padding:24px 22px 22px;display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:start}
+ #precos .pa-p h3{font-size:22px}
+ #precos .pa-para{grid-column:1/-1;min-height:0;margin-top:2px;font-size:14.5px}
+ #precos .pa-pr{grid-column:2;grid-row:1;margin:0;flex-direction:column;align-items:flex-end;gap:2px}
+ #precos .pa-pr b{font-size:34px}
+ #precos .pa-pr s{font-size:13px}
+ #precos .pa-p .btn{grid-column:1/-1;margin-top:16px;padding:13px 18px;font-size:15.5px}
+ #precos .pa-comp summary{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;font-weight:600;font-size:15.5px}
+ #precos .pa-comp summary::after{content:"+";font-size:22px;color:var(--luz);line-height:1}
+ #precos .pa-comp[open] summary::after{content:"–"}
+ #precos .pa-comp[open] summary{border-bottom:1px solid var(--linha)}
+ #precos .pa-comp table{font-size:13.5px}
+ #precos .pa-comp th,#precos .pa-comp td{padding:10px 6px}
+ #precos .pa-comp thead th{font-size:13.5px;padding:12px 4px;font-family:var(--sans);font-weight:700}
+ #precos .pa-comp thead th:first-child{font-size:0;padding:0}
+ #precos .pa-comp td:first-child{padding-left:14px}
+ #precos .pa-lg{display:none}#precos .pa-cu{display:inline;font-size:11.5px;white-space:nowrap}
+ #precos .pa-duas{grid-template-columns:1fr;margin-top:40px}
+ #precos .pa-bloco{padding:22px 20px 8px}
+}
+</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Postigo Digital","url":"https://postigodigital.pt/en/","description":"Websites and Instagram for holiday rentals and local businesses in Portugal.","telephone":"+351923225607","email":"francisco@postigodigital.pt","areaServed":"PT","priceRange":"€€"}</script>
 </head>
 <body>
@@ -822,45 +884,33 @@ section.claro .btn-c:hover{background:#1E3227!important;color:#F3EBDD!important}
   <div class="wrap">
     <p class="kicker rv">Prices</p>
     <h2 class="rv d1">Fixed price. No surprises.</h2>
-    <p class="lead rv d2">Offer valid until 31 March 2027. Prices include VAT. Before you decide, you get a free mock-up made with your own photos. Pay 50% once you approve the mock-up and 50% on delivery.</p>
-    <div class="sel" data-alvo=".precos" data-ini="0" role="tablist"><button type="button" class="on">Essential</button><button type="button">Website + Instagram</button><button type="button">Complete</button></div>
-    <div class="precos">
-      <div class="preco rv">
-        <h3>Essential Website</h3>
-        <div class="valor">€350</div><div class="antes">later €450</div>
-        <ul><li>Up to 5 pages, fast on mobile</li><li>English and Portuguese</li><li>Ready for Google (SEO)</li><li>Contact or booking form</li><li>WhatsApp, phone, Booking or Airbnb buttons</li><li>Ready in 10 days, with 30 days of tweaks</li></ul>
-        <a class="btn btn-s" href="https://wa.me/351923225607?text=Hi%2C%20I%27m%20interested%20in%20the%20Essential%20Website." target="_blank" rel="noopener">I want this</a>
-      </div>
-      <div class="preco dest rv d1">
-        <span class="selo">Recommended</span>
-        <h3>Website + Instagram</h3>
-        <div class="valor">€500</div><div class="antes">later €650</div>
-        <ul><li>Everything in the Essential Website</li><li>Redesigned Instagram: photo, bio and link</li><li>Highlights with matching covers</li><li>9 posts ready for your grid</li><li>Content plan for the first month</li></ul>
-        <a class="btn btn-c" href="https://wa.me/351923225607?text=Hi%2C%20I%27m%20interested%20in%20the%20Website%20%2B%20Instagram%20pack." target="_blank" rel="noopener">I want this <svg class="seta"><use href="#seta"/></svg></a>
-      </div>
-      <div class="preco rv d2">
-        <h3>Complete Website</h3>
-        <div class="valor">€600</div><div class="antes">later €750</div>
-        <ul><li>Everything in the Essential Website</li><li>Up to 8 pages</li><li>Up to 4 languages</li><li>Google Business profile created or improved</li><li>Calendar with free dates, synced with Booking and Airbnb</li></ul>
-        <a class="btn btn-s" href="https://wa.me/351923225607?text=Hi%2C%20I%27m%20interested%20in%20the%20Complete%20Website." target="_blank" rel="noopener">I want this</a>
-      </div>
+    <p class="lead rv d2">Choose your website. Before you decide, you get a free mock-up made with your own photos.</p>
+    <ul class="pa-gar rv d2"><li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#E9B25A"/><path d="M5.8 10.3l2.8 2.7 5.6-5.8" fill="none" stroke="#1E3227" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>50% once you approve the mock-up, 50% on delivery</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#E9B25A"/><path d="M5.8 10.3l2.8 2.7 5.6-5.8" fill="none" stroke="#1E3227" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>VAT included</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#E9B25A"/><path d="M5.8 10.3l2.8 2.7 5.6-5.8" fill="none" stroke="#1E3227" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Offer valid until 31 March 2027</li></ul>
+    <div class="pa-planos">
+      <div class="pa-p rv"><h3>Essential Website</h3><div class="pa-pr"><b>€350</b><s>later €450</s></div><p class="pa-para">Up to 5 pages, in English and Portuguese.</p><a class="btn btn-s" href="https://wa.me/351923225607?text=Hi%2C%20I%27m%20interested%20in%20the%20Essential%20Website." target="_blank" rel="noopener">I want this</a></div>
+      <div class="pa-p dest rv d1"><span class="pa-selo">Recommended</span><h3>Website + Instagram</h3><div class="pa-pr"><b>€500</b><s>later €650</s></div><p class="pa-para">The Essential Website plus a redesigned Instagram, with 9 posts ready.</p><a class="btn btn-c" href="https://wa.me/351923225607?text=Hi%2C%20I%27m%20interested%20in%20the%20Website%20%2B%20Instagram%20pack." target="_blank" rel="noopener">I want this <svg class="seta"><use href="#seta"/></svg></a></div>
+      <div class="pa-p rv d2"><h3>Complete Website</h3><div class="pa-pr"><b>€600</b><s>later €750</s></div><p class="pa-para">Up to 8 pages and 4 languages, with a free-dates calendar.</p><a class="btn btn-s" href="https://wa.me/351923225607?text=Hi%2C%20I%27m%20interested%20in%20the%20Complete%20Website." target="_blank" rel="noopener">I want this</a></div>
     </div>
-    <div class="mensal rv">
-      <div class="mensal-cab"><h3>Instagram management</h3><p>Posts made by us from your photos and videos, every month. Change plan or cancel whenever you like.</p></div>
-      <div class="sel" data-alvo=".niveis2" role="tablist"><button type="button">Light</button><button type="button" class="on">Complete</button><button type="button">Plus</button></div>
-      <div class="niveis2">
-        <div class="nv2"><div class="nv2-t"><b>Light</b><span class="v">€90<small>/month</small></span></div><ul><li>8 posts (2 reels)</li><li>4 stories</li><li>Instagram</li></ul><p>Ideal for cafés, shops and small businesses.</p></div>
-        <div class="nv2 dest"><em>Recommended</em><div class="nv2-t"><b>Complete</b><span class="v">€150<small>/month</small></span></div><ul><li>12 posts (4 reels)</li><li>8 stories</li><li>Instagram and Facebook</li><li>Monthly report</li></ul></div>
-        <div class="nv2"><div class="nv2-t"><b>Plus</b><span class="v">€240<small>/month</small></span></div><ul><li>20 posts (6 reels)</li><li>12 stories</li><li>Instagram and Facebook</li><li>Replies to comments</li><li>Monthly report</li></ul><p>For restaurants and rentals with a lot to show.</p></div>
-      </div>
+    <details class="pa-comp rv" open><summary>Compare what is included</summary><table><thead><tr><th>What is included</th><th>Essential</th><th class="d"><span class="pa-lg">Website + Instagram</span><span class="pa-cu">+ Instagram</span></th><th>Complete</th></tr></thead><tbody>
+      <tr><td>Pages, fast on mobile</td><td class="val">up to 5</td><td class="d val">up to 5</td><td class="val">up to 8</td></tr>
+      <tr><td>Languages</td><td class="val">EN + PT</td><td class="d val">EN + PT</td><td class="val">up to 4</td></tr>
+      <tr><td>Ready for Google (SEO)</td><td class="">✓</td><td class="d">✓</td><td class="">✓</td></tr>
+      <tr><td>Contact or booking form</td><td class="">✓</td><td class="d">✓</td><td class="">✓</td></tr>
+      <tr><td>WhatsApp, phone, Booking or Airbnb buttons</td><td class="">✓</td><td class="d">✓</td><td class="">✓</td></tr>
+      <tr><td>Ready in 10 days, with 30 days of tweaks</td><td class="">✓</td><td class="d">✓</td><td class="">✓</td></tr>
+      <tr><td>Redesigned Instagram: photo, bio and link</td><td class="no">—</td><td class="d">✓</td><td class="no">—</td></tr>
+      <tr><td>Highlights with matching covers</td><td class="no">—</td><td class="d">✓</td><td class="no">—</td></tr>
+      <tr><td>9 posts ready for your grid</td><td class="no">—</td><td class="d">✓</td><td class="no">—</td></tr>
+      <tr><td>Content plan for the first month</td><td class="no">—</td><td class="d">✓</td><td class="no">—</td></tr>
+      <tr><td>Google Business profile created or improved</td><td class="no">—</td><td class="d no">—</td><td class="">✓</td></tr>
+      <tr><td>Calendar with free dates, synced with Booking and Airbnb</td><td class="no">—</td><td class="d no">—</td><td class="">✓</td></tr>
+    </tbody></table></details>
+    <div class="pa-duas">
+      <div class="pa-bloco rv"><h3>Instagram management</h3><p>Posts made by us from your photos and videos, every month. Change plan or cancel whenever you like.</p><div class="pa-l"><div class="n">Light<span>8 posts (2 reels) · 4 stories · Instagram. Ideal for cafés, shops and small businesses.</span></div><span class="v">€90<small>/month</small></span></div><div class="pa-l"><div class="n">Complete<em>Recommended</em><span>12 posts (4 reels) · 8 stories · Instagram and Facebook · monthly report</span></div><span class="v">€150<small>/month</small></span></div><div class="pa-l"><div class="n">Plus<span>20 posts (6 reels) · 12 stories · Instagram and Facebook · replies to comments · monthly report. For restaurants and rentals with a lot to show.</span></div><span class="v">€240<small>/month</small></span></div></div>
+      <div class="pa-bloco rv d1"><h3>Extras</h3><div class="pa-l"><div class="n">Google profile<span>We create or improve your profile on Google and Google Maps: photos, opening hours, services and links to your website and social media.</span></div><span class="v">€49</span></div><div class="pa-l"><div class="n">Instagram Kick-off<span>Profile redone (photo, bio and highlights) and 9 posts ready for your grid.</span></div><span class="v">€150</span></div><div class="pa-l"><div class="n">Website maintenance<span>Changes to prices, photos and texts, up to 1 hour a month.</span></div><span class="v">€15<small>/month</small></span></div></div>
     </div>
-    <div class="extras2 rv">
-      <h3>Extras</h3>
-      <div class="ex"><div><b>Google profile</b><p>We create or improve your profile on Google and Google Maps: photos, opening hours, services and links to your website and social media.</p></div><span class="v">€49</span></div>
-      <div class="ex"><div><b>Instagram Kick-off</b><p>Profile redone (photo, bio and highlights) and 9 posts ready for your grid.</p></div><span class="v">€150</span></div>
-      <div class="ex"><div><b>Website maintenance</b><p>Changes to prices, photos and texts, up to 1 hour a month.</p></div><span class="v">€15<small>/month</small></span></div>
-    </div>
-    <p class="nota">On every website: required legal content (Complaints Book, privacy and, for holiday rentals, RNAL/RNT and funding pages). Domain and hosting in the client's name. Two rounds of changes included.</p>
+    <p class="pa-nota">On every website: required legal content (Complaints Book, privacy and, for holiday rentals, RNAL/RNT and funding pages). Domain and hosting in the client's name. Two rounds of changes included.</p>
+    <script>if(matchMedia("(max-width:920px)").matches){var pc=document.querySelector("#precos .pa-comp");if(pc)pc.removeAttribute("open")}</script>
   </div>
 </section>
 
