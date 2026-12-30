@@ -548,10 +548,10 @@ section.claro{--luz:#A9792A}
 
 /* 7/12: telemóveis dos trabalhos mais altos e ligeiramente sobrepostos; botões claros no hover; telemóvel do contacto menor */
 section.claro .btn-c:hover{background:#1E3227!important;color:#F3EBDD!important}
-@media(min-width:861px){.t1{width:262px;--h:560px;left:4%}.t2{width:214px;left:calc(4% + 212px);right:auto;top:84px}.t2 .tela{height:452px}.t2 .tela img{height:100%;object-fit:cover;object-position:top}}
-@media(min-width:861px) and (max-width:1100px){.t1{width:236px;--h:500px;left:2%}.t2{width:192px;left:calc(2% + 190px);top:74px}.t2 .tela{height:404px}}
-@media(max-width:860px){.t1{width:206px;--h:440px;left:0}.t2{width:160px;left:158px;right:auto;top:64px}.t2 .tela{height:336px}.t2 .tela img{height:100%;object-fit:cover;object-position:top}}
-@media(max-width:380px){.t1{width:190px;--h:404px}.t2{width:148px;left:146px}.t2 .tela{height:310px}}
+@media(min-width:861px){.t1{width:262px;--h:560px;left:4%}.t2{width:214px;left:calc(4% + 212px);right:auto;top:84px}.t2 .tela{height:422px}.t2 .tela{display:flex;flex-direction:column}.t2 .tela .est{flex:none;height:auto}.t2 .tela .est+img{flex:1;min-height:0;height:auto;object-fit:cover;object-position:top}}
+@media(min-width:861px) and (max-width:1100px){.t1{width:236px;--h:500px;left:2%}.t2{width:192px;left:calc(2% + 190px);top:74px}.t2 .tela{height:378px}}
+@media(max-width:860px){.t1{width:206px;--h:440px;left:0}.t2{width:160px;left:158px;right:auto;top:64px}.t2 .tela{height:312px}.t2 .tela{display:flex;flex-direction:column}.t2 .tela .est{flex:none;height:auto}.t2 .tela .est+img{flex:1;min-height:0;height:auto;object-fit:cover;object-position:top}}
+@media(max-width:380px){.t1{width:190px;--h:404px}.t2{width:148px;left:146px}.t2 .tela{height:288px}}
 @media(min-width:1101px){.k4tel .tel.kt{width:272px;--h:566px}}
 
 .todos4{margin-top:26px;display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap;padding:18px 22px;border:1px solid rgba(30,50,39,.14);border-radius:16px;background:rgba(255,255,255,.55)}
@@ -794,7 +794,7 @@ section.claro .btn-c:hover{background:#1E3227!important;color:#F3EBDD!important}
       <a class="btn btn-c btn-principal btnB" href="#contacto">Pedir esboço grátis <svg class="seta"><use href="#seta"/></svg></a>
       <div class="h2msg" aria-hidden="true"><span>Pensado para o telemóvel</span><p>A maioria dos seus clientes vai vê-lo primeiro no telemóvel. Por isso, cada site é desenhado a começar por aí.</p></div>
       <div class="tab" aria-hidden="true"><span class="etq etq-tab">negócio local · exemplo</span><div class="cam"></div><div class="tela"><div class="rola fd-tab"></div></div></div>
-      <div class="tel tb" aria-hidden="true"><div class="ilha"></div><div class="tela car"><div class="sl on"><img class="topo" src="/img/sb-empresa-3.webp" alt="" width="420" height="122"><div class="rola fd-tel"></div></div><div class="sl"><img class="topo" src="/img/sb-junta-3.webp" alt="" width="420" height="122" loading="lazy"><div class="rola" data-bg="/img/r-junta-3.webp?v=2"></div></div><div class="sl"><img class="topo" src="/img/sb-hortela.webp" alt="" width="420" height="75" loading="lazy"><div class="rola" data-bg="/img/r-hortela.webp"></div></div><div class="sl"><img class="topo" src="/img/sb-estudio-3.webp" alt="" width="420" height="122" loading="lazy"><div class="rola" data-bg="/img/r-estudio-3.webp?v=2"></div></div></div><span class="etq etq-tb" aria-live="off">empresa<i class="sep"> · </i><i class="l2">exemplo</i></span></div>
+      <div class="tel tb" aria-hidden="true"><div class="ilha"></div><div class="tela car"><div class="sl on"><img class="topo" src="/img/sb-empresa-3.webp?v=3" alt="" width="420" height="122"><div class="rola fd-tel"></div></div><div class="sl"><img class="topo" src="/img/sb-junta-3.webp?v=3" alt="" width="420" height="122" loading="lazy"><div class="rola" data-bg="/img/r-junta-3.webp?v=2"></div></div><div class="sl"><img class="topo" src="/img/sb-hortela.webp?v=3" alt="" width="420" height="75" loading="lazy"><div class="rola" data-bg="/img/r-hortela.webp"></div></div><div class="sl"><img class="topo" src="/img/sb-estudio-3.webp?v=3" alt="" width="420" height="122" loading="lazy"><div class="rola" data-bg="/img/r-estudio-3.webp?v=2"></div></div></div><span class="etq etq-tb" aria-live="off">empresa<i class="sep"> · </i><i class="l2">exemplo</i></span></div>
     </div>
   </div>
 </section>
@@ -858,15 +858,38 @@ section.claro .btn-c:hover{background:#1E3227!important;color:#F3EBDD!important}
   <div class="wrap">
     <p class="kicker rv">Trabalhos</p>
     <h2 class="rv d1">O que já fizemos.</h2>
-    <p class="lead rv d2">Um caso real, a nossa própria casa, e exemplos para experimentar. Cada site é feito à medida: cores, textos e fotografias escolhem-se consigo.</p>
+    <p class="lead rv d2">Dois casos reais, um deles a nossa própria casa, e exemplos para experimentar. Cada site é feito à medida: cores, textos e fotografias escolhem-se consigo.</p>
   </div>
 </section>
 <section id="caso" class="claro">
   <div class="wrap caso-grid">
     <div>
       <p class="kicker rv">01 · Caso real</p>
+      <h2 class="rv d1">Quinta do Circo.</h2>
+      <p class="lead rv d2">Uma casa de pedra com piscina, no sopé da Serra da Estrela.</p>
+      <ul class="feitos">
+        <li class="rv"><span>01</span>Site em português, inglês, francês e espanhol</li>
+        <li class="rv d1"><span>02</span>Pedido de reserva direto, por email ou WhatsApp, com uma estimativa do valor</li>
+        <li class="rv d2"><span>03</span>A casa no verão e na neve, com as suas próprias fotografias</li>
+        <li class="rv d3"><span>04</span>Opiniões do Booking e do Google reunidas na página</li>
+        <li class="rv d3"><span>05</span>Registo de turismo, Livro de Reclamações e privacidade incluídos</li>
+      </ul>
+      <div class="acoes rv">
+        <a class="btn btn-c" href="https://quintadocirco.com/" target="_blank" rel="noopener">Ver o site <svg class="seta"><use href="#seta"/></svg></a>
+      </div>
+    </div>
+    <div class="palco rv d1">
+      <div class="tel t1"><div class="ilha"></div><div class="tela"><img class="topo" src="/img/qc-topo.webp?v=3" alt="" width="540" height="154" loading="lazy"><div class="rola" data-bg="/img/qc-rola.webp"></div></div><span class="etq">quintadocirco.com</span></div>
+      <div class="tel t2"><div class="tela"><img class="est" src="/img/barra-tel.svg" width="390" height="50" alt="" style="background:#FAF7EF"><img src="/img/qc-inverno.webp" alt="A secção de inverno do site da Quinta do Circo, com a casa e a piscina cobertas de neve" width="460" height="863" loading="lazy"></div></div>
+    </div>
+  </div>
+</section>
+<section id="caso-hortela" class="claro">
+  <div class="wrap caso-grid">
+    <div>
+      <p class="kicker rv">02 · A nossa casa</p>
       <h2 class="rv d1">Quinta Hortelã da Ribeira.</h2>
-      <p class="lead rv d2">Turismo rural na Serra da Estrela. É a nossa casa, e foi aqui que tudo começou.</p>
+      <p class="lead rv d2">Turismo rural na Serra da Estrela. Foi aqui que tudo começou.</p>
       <ul class="feitos">
         <li class="rv"><span>01</span>Site novo em português, inglês, francês e espanhol</li>
         <li class="rv d1"><span>02</span>WordPress e tema pago substituídos por um site rápido, sem mensalidades</li>
@@ -880,15 +903,15 @@ section.claro .btn-c:hover{background:#1E3227!important;color:#F3EBDD!important}
       </div>
     </div>
     <div class="palco rv d1">
-      <div class="tel t1"><div class="ilha"></div><div class="tela"><img class="topo" src="/img/cf7d203ae2.webp" alt="" width="540" height="152" loading="lazy"><div class="rola" data-bg="/img/3b2c3b8aab.webp"></div></div><span class="etq">horteladaribeira.pt</span></div>
-      <div class="tel t2"><div class="tela"><img src="/img/766a57c527.webp" alt="Instagram da Quinta Hortelã da Ribeira" width="460" height="863" loading="lazy"></div><span class="etq">@_horteladaribeira</span></div>
+      <div class="tel t1"><div class="ilha"></div><div class="tela"><img class="topo" src="/img/cf7d203ae2.webp?v=3" alt="" width="540" height="152" loading="lazy"><div class="rola" data-bg="/img/3b2c3b8aab.webp"></div></div><span class="etq">horteladaribeira.pt</span></div>
+      <div class="tel t2"><div class="tela"><img class="est" src="/img/barra-tel-clara.svg" width="390" height="50" alt="" style="background:#0C1015"><img src="/img/766a57c527.webp" alt="Instagram da Quinta Hortelã da Ribeira" width="460" height="863" loading="lazy"></div><span class="etq">@_horteladaribeira</span></div>
     </div>
   </div>
 </section>
 
 <section id="exemplos" class="claro">
   <div class="wrap">
-    <p class="kicker rv">02 · Exemplos</p>
+    <p class="kicker rv">03 · Exemplos</p>
     <h2 class="rv d1">Abra e experimente.</h2>
     <p class="lead rv d2">Oito sites de exemplo, para ver no telemóvel como ficaria o seu. Escolha datas, faça uma encomenda ou peça um orçamento: é só para experimentar, nada é enviado.</p>
     <ul class="exs rv"><li><a href="https://demo.postigodigital.pt/modelos/refugio/" target="_blank" rel="noopener"><img src="/lp/m3-refugio.webp?v=2" alt="Site de exemplo no telemóvel: Casa da Azenha" width="520" height="1069" loading="lazy" decoding="async"><span><small>Turismo rural</small><b>Casa da Azenha</b><i>Escolha a chegada e a saída.</i></span></a></li><li><a href="https://demo.postigodigital.pt/modelos/luminosa/" target="_blank" rel="noopener"><img src="/lp/m3-luminosa.webp?v=2" alt="Site de exemplo no telemóvel: Casa Maré" width="520" height="1069" loading="lazy" decoding="async"><span><small>Alojamento local</small><b>Casa Maré</b><i>Peça uma reserva direta.</i></span></a></li><li><a href="https://demo.postigodigital.pt/modelos/balcao/" target="_blank" rel="noopener"><img src="/lp/m3-balcao.webp?v=2" alt="Site de exemplo no telemóvel: Padaria Forno Velho" width="520" height="1069" loading="lazy" decoding="async"><span><small>Padaria</small><b>Padaria Forno Velho</b><i>Encomende e acompanhe o pedido.</i></span></a></li><li><a href="https://demo.postigodigital.pt/modelos/mesa/" target="_blank" rel="noopener"><img src="/lp/m3-mesa.webp?v=2" alt="Site de exemplo no telemóvel: Taberna da Ponte" width="520" height="1069" loading="lazy" decoding="async"><span><small>Restaurante</small><b>Taberna da Ponte</b><i>Reserve uma mesa.</i></span></a></li><li><a href="https://demo.postigodigital.pt/modelos/loja/" target="_blank" rel="noopener"><img src="/lp/m3-loja.webp?v=2" alt="Site de exemplo no telemóvel: Loja Alecrim" width="520" height="1069" loading="lazy" decoding="async"><span><small>Loja</small><b>Loja Alecrim</b><i>Veja produtos e vales de oferta.</i></span></a></li><li><a href="https://demo.postigodigital.pt/modelos/estudio/" target="_blank" rel="noopener"><img src="/lp/m3-estudio.webp?v=2" alt="Site de exemplo no telemóvel: Estúdio Lírio" width="520" height="1069" loading="lazy" decoding="async"><span><small>Estética</small><b>Estúdio Lírio</b><i>Marque o dia e a hora.</i></span></a></li><li><a href="https://demo.postigodigital.pt/modelos/empresa/" target="_blank" rel="noopener"><img src="/lp/m3-empresa.webp?v=2" alt="Site de exemplo no telemóvel: Serra &amp; Vidal" width="520" height="1069" loading="lazy" decoding="async"><span><small>Empresa</small><b>Serra &amp; Vidal</b><i>Peça um orçamento com fotografias.</i></span></a></li><li><a href="https://demo.postigodigital.pt/modelos/junta/" target="_blank" rel="noopener"><img src="/lp/m3-junta.webp?v=2" alt="Site de exemplo no telemóvel: Vale do Freixo" width="520" height="1069" loading="lazy" decoding="async"><span><small>Junta de freguesia</small><b>Vale do Freixo</b><i>Comunique uma ocorrência.</i></span></a></li></ul>
